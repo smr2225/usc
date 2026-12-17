@@ -1,0 +1,471 @@
+[
+  {
+    "id": "title",
+    "ru": "Онтология власти и договорной власти",
+    "en": "Ontology of Power and Contractual Power",
+    "es": "Ontología del poder y del poder contractual",
+    "fr": "Ontologie du pouvoir et du pouvoir contractuel"
+  },
+  {
+    "id": "subtitle",
+    "ru": "Итоги исследования онтологии демократической власти",
+    "en": "Findings of a study of the ontology of democratic power",
+    "es": "Resultados de un estudio sobre la ontología del poder democrático",
+    "fr": "Résultats d'une étude sur l'ontologie du pouvoir démocratique"
+  },
+  {
+    "id": "back",
+    "ru": "← К Диамату",
+    "en": "← To Philosophy",
+    "es": "← A Filosofía",
+    "fr": "← À la philosophie"
+  },
+  {
+    "id": "sec_1",
+    "type": "section",
+    "ru": "Возникновение и развитие власти",
+    "en": "The Emergence and Development of Power",
+    "es": "Surgimiento y desarrollo del poder",
+    "fr": "Émergence et développement du pouvoir"
+  },
+  {
+    "id": "p_01",
+    "type": "paragraph",
+    "ru": "Социум — это форма живой материи, в которой информационные процессы между группой живых систем обеспечивают увеличение организации этой группы в целом через разделение деятельности.",
+    "en": "Society is a form of living matter in which information processes among a group of living systems increase the organization of the group as a whole through the division of activity.",
+    "es": "La sociedad es una forma de materia viva en la que los procesos de información entre un grupo de sistemas vivos aumentan la organización del grupo en su conjunto mediante la división de actividades.",
+    "fr": "La société est une forme de matière vivante dans laquelle les processus d'information entre un groupe de systèmes vivants accroissent l'organisation de ce groupe dans son ensemble par la division des activités."
+  },
+  {
+    "id": "p_02",
+    "type": "paragraph",
+    "ru": "Последовательность возникновения и развития социальной власти:\nБиологическая общность.\nСпециализация сигналов и реакций.\nВозникновение социальных ролей.\nЗакрепление отношений между социальными ролями.\nВозникновение роли управления.\nВозникновение власти как средства управления.",
+    "en": "The sequence in which social power emerges and develops:\nA biological community.\nThe specialization of signals and responses.\nThe emergence of social roles.\nThe establishment of relations between social roles.\nThe emergence of the role of management.\nThe emergence of power as a means of management.",
+    "es": "Secuencia del surgimiento y desarrollo del poder social:\nUna comunidad biológica.\nLa especialización de señales y respuestas.\nEl surgimiento de roles sociales.\nLa consolidación de las relaciones entre los roles sociales.\nEl surgimiento del rol de dirección.\nEl surgimiento del poder como medio de dirección.",
+    "fr": "Séquence d'émergence et de développement du pouvoir social :\nUne communauté biologique.\nLa spécialisation des signaux et des réactions.\nL'émergence des rôles sociaux.\nLa consolidation des relations entre les rôles sociaux.\nL'émergence du rôle de direction.\nL'émergence du pouvoir comme moyen de direction."
+  },
+  {
+    "id": "p_03",
+    "type": "paragraph",
+    "ru": "Отчуждение власти от её исходной функции — использование власти её носителем не только для управления коллективной деятельностью, но и для удовлетворения собственных интересов.",
+    "en": "The alienation of power from its original function occurs when its holder uses it not only to manage collective activity but also to serve personal interests.",
+    "es": "El poder se enajena de su función original cuando quien lo ejerce lo utiliza no solo para dirigir la actividad colectiva, sino también para satisfacer sus propios intereses.",
+    "fr": "Le pouvoir s'aliène de sa fonction initiale lorsque son détenteur l'utilise non seulement pour organiser l'activité collective, mais aussi pour satisfaire ses propres intérêts."
+  },
+  {
+    "id": "p_04",
+    "type": "paragraph",
+    "ru": "Перерождение власти — власть начинает обслуживать потребности носителя власти в большей степени, чем коллективные потребности.",
+    "en": "The degeneration of power occurs when it serves the needs of its holder more than collective needs.",
+    "es": "El poder se pervierte cuando empieza a servir las necesidades de quien lo ejerce más que las necesidades colectivas.",
+    "fr": "Le pouvoir se dénature lorsqu'il sert davantage les besoins de son détenteur que les besoins collectifs."
+  },
+  {
+    "id": "p_05",
+    "type": "paragraph",
+    "ru": "Социальные отношения порождают управление в социуме. Управление представляет специализированную деятельность по организации коллективной деятельности социума. Власть представляет метод управления социумом.",
+    "en": "Social relations give rise to management within society. Management is specialized activity that organizes society's collective activity. Power is a method of managing society.",
+    "es": "Las relaciones sociales dan lugar a la dirección en la sociedad. La dirección es una actividad especializada que organiza la actividad colectiva de la sociedad. El poder es un método para dirigir la sociedad.",
+    "fr": "Les relations sociales font naître la direction au sein de la société. La direction est une activité spécialisée qui organise l'activité collective de la société. Le pouvoir est une méthode de direction de la société."
+  },
+  {
+    "id": "p_06",
+    "type": "paragraph",
+    "ru": "Силовые и прочие взаимодействия вне социальных отношений являются биологическими. Властные отношения возникают стихийно и закрепляются отбором.",
+    "en": "Force and other interactions outside social relations are biological. Relations of power arise spontaneously and become established through selection.",
+    "es": "Las interacciones basadas en la fuerza y otras interacciones ajenas a las relaciones sociales son biológicas. Las relaciones de poder surgen espontáneamente y se consolidan mediante la selección.",
+    "fr": "Les rapports de force et les autres interactions en dehors des relations sociales sont biologiques. Les relations de pouvoir apparaissent spontanément et se consolident par la sélection."
+  },
+  {
+    "id": "p_07",
+    "type": "paragraph",
+    "ru": "Рост социума и усложнение коллективной деятельности ведут к разделению управленческой деятельности и возникновению властных групп. Отдельный индивид уже не может обеспечить необходимую полноту и качество управления.",
+    "en": "As society grows and collective activity becomes more complex, management becomes divided and power groups emerge. An individual can no longer provide the required scope and quality of management alone.",
+    "es": "El crecimiento de la sociedad y la creciente complejidad de la actividad colectiva conducen a la división de las tareas de dirección y al surgimiento de grupos de poder. Un individuo ya no puede garantizar por sí solo la amplitud y la calidad necesarias de la dirección.",
+    "fr": "La croissance de la société et la complexification de l'activité collective entraînent la division des tâches de direction et l'émergence de groupes de pouvoir. Un individu ne peut plus assurer seul l'étendue et la qualité nécessaires de la direction."
+  },
+  {
+    "id": "sec_2",
+    "type": "section",
+    "ru": "Методы осуществления власти",
+    "en": "Methods of Exercising Power",
+    "es": "Métodos de ejercicio del poder",
+    "fr": "Méthodes d'exercice du pouvoir"
+  },
+  {
+    "id": "table_methods",
+    "type": "table",
+    "ru": {
+      "headers": ["Метод", "Характеристика", "Уровень возникновения"],
+      "rows": [
+        ["Сила", "Использование биологических возможностей индивида или группы", "Биологический"],
+        ["Статус", "Использование положения в системе социальных отношений", "Социальный"],
+        ["Обычай", "Использование закреплённых социальных отношений", "Социальный"],
+        ["Договор", "Использование понятийной культурной (трудовой) организации властных отношений", "Культурный"]
+      ]
+    },
+    "en": {
+      "headers": ["Method", "Description", "Level of origin"],
+      "rows": [
+        ["Force", "Use of the biological capacities of an individual or group", "Biological"],
+        ["Status", "Use of one's position in the system of social relations", "Social"],
+        ["Custom", "Use of established social relations", "Social"],
+        ["Contract", "Use of a conceptual, cultural (labor-based) organization of power relations", "Cultural"]
+      ]
+    },
+    "es": {
+      "headers": ["Método", "Descripción", "Nivel de origen"],
+      "rows": [
+        ["Fuerza", "Uso de las capacidades biológicas de un individuo o grupo", "Biológico"],
+        ["Estatus", "Uso de la posición en el sistema de relaciones sociales", "Social"],
+        ["Costumbre", "Uso de relaciones sociales consolidadas", "Social"],
+        ["Contrato", "Uso de una organización conceptual y cultural (basada en el trabajo) de las relaciones de poder", "Cultural"]
+      ]
+    },
+    "fr": {
+      "headers": ["Méthode", "Description", "Niveau d'origine"],
+      "rows": [
+        ["Force", "Utilisation des capacités biologiques d'un individu ou d'un groupe", "Biologique"],
+        ["Statut", "Utilisation de la position dans le système des relations sociales", "Social"],
+        ["Coutume", "Utilisation de relations sociales établies", "Social"],
+        ["Contrat", "Utilisation d'une organisation conceptuelle et culturelle (fondée sur le travail) des relations de pouvoir", "Culturel"]
+      ]
+    }
+  },
+  {
+    "id": "p_08",
+    "type": "paragraph",
+    "ru": "Возникновение новых методов осуществления власти сосуществует с предшествующими. Различные формы власти имеют преимущества при различных условиях коллективной деятельности.",
+    "en": "New methods of exercising power coexist with those that came before them. Different forms of power have advantages under different conditions of collective activity.",
+    "es": "Los nuevos métodos de ejercicio del poder coexisten con los anteriores. Las distintas formas de poder ofrecen ventajas según las condiciones de la actividad colectiva.",
+    "fr": "Les nouvelles méthodes d'exercice du pouvoir coexistent avec les précédentes. Les différentes formes de pouvoir présentent des avantages selon les conditions de l'activité collective."
+  },
+  {
+    "id": "sec_3",
+    "type": "section",
+    "ru": "Возникновение договорной власти",
+    "en": "The Emergence of Contractual Power",
+    "es": "Surgimiento del poder contractual",
+    "fr": "Émergence du pouvoir contractuel"
+  },
+  {
+    "id": "p_09",
+    "type": "paragraph",
+    "ru": "Труд — понятийная целенаправленная систематическая организация (планирование) коллективного действия по преобразованию реальности для получения благ сообществом через расширение свободы.",
+    "en": "Labor is the conceptual, purposeful, and systematic organization (planning) of collective action to transform reality and produce benefits for a community by expanding freedom.",
+    "es": "El trabajo es la organización conceptual, intencional y sistemática (planificación) de la acción colectiva para transformar la realidad y obtener bienes para la comunidad mediante la ampliación de la libertad.",
+    "fr": "Le travail est l'organisation conceptuelle, intentionnelle et systématique (la planification) d'une action collective visant à transformer la réalité et à procurer des biens à la communauté en élargissant la liberté."
+  },
+  {
+    "id": "p_10",
+    "type": "paragraph",
+    "ru": "Костровая (постоянный огонь на стоянке) культура представляет собой первоначальный пример труда, требующего систематического долговременного понятийного планирования коллективной деятельности.",
+    "en": "The hearth culture (maintaining a permanent fire at a settlement) is an early example of labor requiring systematic, long-term conceptual planning of collective activity.",
+    "es": "La cultura del hogar (mantener un fuego permanente en un asentamiento) es un ejemplo temprano de trabajo que requiere una planificación conceptual, sistemática y duradera de la actividad colectiva.",
+    "fr": "La culture du foyer (maintien d'un feu permanent dans un établissement) est un exemple précoce de travail exigeant une planification conceptuelle, systématique et durable de l'activité collective."
+  },
+  {
+    "id": "p_11",
+    "type": "paragraph",
+    "ru": "Труд развивает способность к понятийному планированию. Развитие труда ведёт к развитию форм управления, то есть власти. Понятийное планирование распространяется с организации труда на организацию управления и властных отношений.",
+    "en": "Labor develops the capacity for conceptual planning. The development of labor leads to the development of forms of management, that is, power. Conceptual planning extends from organizing labor to organizing management and relations of power.",
+    "es": "El trabajo desarrolla la capacidad de planificación conceptual. El desarrollo del trabajo conduce al desarrollo de formas de dirección, es decir, de poder. La planificación conceptual se extiende desde la organización del trabajo hasta la organización de la dirección y de las relaciones de poder.",
+    "fr": "Le travail développe la capacité de planification conceptuelle. Le développement du travail entraîne celui des formes de direction, c'est-à-dire du pouvoir. La planification conceptuelle s'étend de l'organisation du travail à celle de la direction et des relations de pouvoir."
+  },
+  {
+    "id": "p_12",
+    "type": "paragraph",
+    "ru": "Первоначальное понятийное планирование позволяет совершенствовать существующие социальные формы власти. В дальнейшем возникает возможность понятийно устанавливать властные отношения независимо от силы, статуса и обычая — посредством понятия договора. Договорные властные отношения развиваются от отношений внутри трудовых коллективов до отношений власти всего общества.",
+    "en": "Early conceptual planning makes it possible to improve existing social forms of power. Later, power relations can be established conceptually, independently of force, status, or custom, through the concept of contract. Contractual power relations develop from relations within labor collectives to relations of power across society as a whole.",
+    "es": "La planificación conceptual inicial permite perfeccionar las formas sociales de poder existentes. Más adelante, es posible establecer conceptualmente relaciones de poder con independencia de la fuerza, el estatus y la costumbre, mediante el concepto de contrato. Las relaciones de poder contractual se desarrollan desde los vínculos dentro de los colectivos de trabajo hasta las relaciones de poder de toda la sociedad.",
+    "fr": "La planification conceptuelle initiale permet d'améliorer les formes sociales de pouvoir existantes. Par la suite, les relations de pouvoir peuvent être établies conceptuellement, indépendamment de la force, du statut et de la coutume, au moyen du concept de contrat. Les relations de pouvoir contractuel se développent des rapports au sein des collectifs de travail jusqu'aux relations de pouvoir de la société entière."
+  },
+  {
+    "id": "sec_4",
+    "type": "section",
+    "ru": "Особенности договорной власти",
+    "en": "Characteristics of Contractual Power",
+    "es": "Características del poder contractual",
+    "fr": "Caractéristiques du pouvoir contractuel"
+  },
+  {
+    "id": "p_13",
+    "type": "paragraph",
+    "ru": "Совокупность индивидов, как объектов, является толпой, социальной сущностью. Договорная власть переводит социальную сущность в культурную, выделяя субъект власти (политический), начиная трудовую деятельность по преобразованию власти из социальной в культурную. Переход происходит через опосредование: представитель (лидер, делегат, процедура) придаёт множеству форму и направленную волю — субъектность, а само множество через договор (в том числе через передачу голоса) санкционирует это оформление.",
+    "en": "A collection of individuals considered as objects is a crowd, a social entity. Contractual power transforms this social entity into a cultural one by identifying a political subject and beginning the work of transforming power from social to cultural. The transition is mediated: a representative (leader, delegate, or procedure) gives the multitude form, directed will, and agency; the multitude, in turn, authorizes this arrangement through a contract, including by transferring its vote.",
+    "es": "Un conjunto de individuos considerados como objetos constituye una multitud, una entidad social. El poder contractual transforma esa entidad social en una entidad cultural al constituir un sujeto político e iniciar el trabajo de transformar el poder de social en cultural. La transición está mediada: un representante (líder, delegado o procedimiento) da forma, voluntad orientada y condición de sujeto a la multitud; esta, a su vez, legitima esa configuración mediante un contrato, incluso mediante la transferencia del voto.",
+    "fr": "Un ensemble d'individus considérés comme des objets constitue une foule, une entité sociale. Le pouvoir contractuel transforme cette entité sociale en entité culturelle en constituant un sujet politique et en engageant le travail de transformation du pouvoir social en pouvoir culturel. Cette transition est médiatisée : un représentant (dirigeant, délégué ou procédure) donne à la multitude une forme, une volonté orientée et une capacité d'action ; la multitude autorise en retour cette configuration par un contrat, notamment par le transfert du vote."
+  },
+  {
+    "id": "p_14",
+    "type": "paragraph",
+    "ru": "Всякая договорная власть в развитом обществе является представительской, поскольку управление требует разделения и специализации деятельности.",
+    "en": "In a developed society, all contractual power is representative, because management requires the division and specialization of activity.",
+    "es": "En una sociedad desarrollada, todo poder contractual es representativo, ya que la dirección requiere dividir y especializar las actividades.",
+    "fr": "Dans une société développée, tout pouvoir contractuel est représentatif, car la direction exige la division et la spécialisation des activités."
+  },
+  {
+    "id": "p_15",
+    "type": "paragraph",
+    "ru": "Непосредственное принятие коллективных решений не является осуществлением власти. Голосование выражает коллективную волю, но само по себе не обеспечивает её реализации.",
+    "en": "Making collective decisions directly is not itself an exercise of power. Voting expresses collective will but does not, by itself, ensure that this will is carried out.",
+    "es": "La toma directa de decisiones colectivas no constituye por sí misma el ejercicio del poder. La votación expresa la voluntad colectiva, pero no garantiza por sí sola su realización.",
+    "fr": "La prise directe de décisions collectives ne constitue pas en soi un exercice du pouvoir. Le vote exprime la volonté collective, mais ne garantit pas à lui seul sa mise en œuvre."
+  },
+  {
+    "id": "p_16",
+    "type": "paragraph",
+    "ru": "Государственные системы власти сочетают различные методы осуществления власти и способы её организации.",
+    "en": "State systems of power combine different methods of exercising power and different ways of organizing it.",
+    "es": "Los sistemas estatales de poder combinan distintos métodos de ejercicio del poder y distintas formas de organizarlo.",
+    "fr": "Les systèmes étatiques de pouvoir combinent différentes méthodes d'exercice du pouvoir et différentes façons de l'organiser."
+  },
+  {
+    "id": "sec_5",
+    "type": "section",
+    "ru": "Формы договорной власти",
+    "en": "Forms of Contractual Power",
+    "es": "Formas del poder contractual",
+    "fr": "Formes du pouvoir contractuel"
+  },
+  {
+    "id": "p_17",
+    "type": "paragraph",
+    "ru": "В результате исследования выделены две качественно различные формы договорной власти по уровню организации управляемых.",
+    "en": "The study identifies two qualitatively different forms of contractual power, distinguished by the level at which those being governed are organized.",
+    "es": "El estudio distingue dos formas cualitativamente diferentes de poder contractual según el nivel de organización de quienes son gobernados.",
+    "fr": "L'étude distingue deux formes qualitativement différentes de pouvoir contractuel selon le niveau d'organisation des gouvernés."
+  },
+  {
+    "id": "table_forms",
+    "type": "table",
+    "ru": {
+      "headers": ["Форма", "Организация управляемых", "Уровень низовой организации"],
+      "rows": [
+        ["Индивидуальная и партийная (в названии — демократическая)", "Толпа", "Социальный"],
+        ["Советская", "Трудовой коллектив", "Культурный"]
+      ]
+    },
+    "en": {
+      "headers": ["Form", "Organization of those governed", "Level of grassroots organization"],
+      "rows": [
+        ["Individual and party-based (called democratic)", "Crowd", "Social"],
+        ["Soviet", "Labor collective", "Cultural"]
+      ]
+    },
+    "es": {
+      "headers": ["Forma", "Organización de los gobernados", "Nivel de organización de base"],
+      "rows": [
+        ["Individual y partidista (denominada democrática)", "Multitud", "Social"],
+        ["Soviética", "Colectivo de trabajo", "Cultural"]
+      ]
+    },
+    "fr": {
+      "headers": ["Forme", "Organisation des gouvernés", "Niveau d'organisation de base"],
+      "rows": [
+        ["Individuelle et partisane (qualifiée de démocratique)", "Foule", "Social"],
+        ["Soviétique", "Collectif de travail", "Culturel"]
+      ]
+    }
+  },
+  {
+    "id": "p_18",
+    "type": "paragraph",
+    "ru": "Толпа — совокупность индивидов, не объединённых постоянной совместной деятельностью и не обладающих устойчивой внутренней организацией для достижения общих целей.",
+    "en": "A crowd is a collection of individuals who are not united by ongoing joint activity and lack a stable internal organization for achieving common goals.",
+    "es": "Una multitud es un conjunto de individuos que no están unidos por una actividad conjunta permanente y carecen de una organización interna estable para alcanzar objetivos comunes.",
+    "fr": "Une foule est un ensemble d'individus qui ne sont pas unis par une activité commune permanente et ne disposent pas d'une organisation interne stable pour atteindre des objectifs communs."
+  },
+  {
+    "id": "sec_6",
+    "type": "section",
+    "ru": "Демократия — договорная власть, опирающаяся на толпу",
+    "en": "Democracy: Contractual Power Based on the Crowd",
+    "es": "Democracia: poder contractual basado en la multitud",
+    "fr": "Démocratie : pouvoir contractuel fondé sur la foule"
+  },
+  {
+    "id": "p_19",
+    "type": "paragraph",
+    "ru": "Индивидуальная власть. Субъектом избрания выступает отдельный индивид, хотя за ним может стоять властная группа.",
+    "en": "Individual power: the person elected is an individual, although a power group may stand behind that person.",
+    "es": "Poder individual: la persona elegida es un individuo, aunque detrás de ella puede haber un grupo de poder.",
+    "fr": "Pouvoir individuel : la personne élue est un individu, même si un groupe de pouvoir peut se tenir derrière elle."
+  },
+  {
+    "id": "p_20",
+    "type": "paragraph",
+    "ru": "Партийная власть. Субъектом избрания выступает организованная политическая группа. Партия обеспечивает большую устойчивость и прогнозируемость организации управления при смене отдельных индивидов, но создаёт условия для бюрократизации.",
+    "en": "Party-based power: the elected subject is an organized political group. A party makes the organization of management more stable and predictable when individuals change, but creates conditions for bureaucratization.",
+    "es": "Poder partidista: el sujeto elegido es un grupo político organizado. Un partido aporta mayor estabilidad y previsibilidad a la organización de la dirección cuando cambian las personas, pero crea condiciones para la burocratización.",
+    "fr": "Pouvoir partisan : le sujet élu est un groupe politique organisé. Un parti rend l'organisation de la direction plus stable et prévisible lors du remplacement d'individus, mais crée des conditions propices à la bureaucratisation."
+  },
+  {
+    "id": "p_21",
+    "type": "paragraph",
+    "ru": "Обе разновидности опираются на толпу, а не на организацию совместного труда. Отсутствие у толпы постоянной совместной деятельности облегчает манипулирование ею.",
+    "en": "Both variants rely on a crowd rather than on the organization of joint labor. The crowd's lack of ongoing shared activity makes it easier to manipulate.",
+    "es": "Ambas variantes se apoyan en una multitud, no en la organización del trabajo conjunto. La falta de una actividad común permanente facilita su manipulación.",
+    "fr": "Les deux variantes s'appuient sur une foule plutôt que sur l'organisation du travail commun. L'absence d'activité commune permanente facilite la manipulation de la foule."
+  },
+  {
+    "id": "sec_7",
+    "type": "section",
+    "ru": "Советы — договорная власть, опирающаяся на труд",
+    "en": "Soviets: Contractual Power Based on Labor",
+    "es": "Soviets: poder contractual basado en el trabajo",
+    "fr": "Soviets : pouvoir contractuel fondé sur le travail"
+  },
+  {
+    "id": "p_22",
+    "type": "paragraph",
+    "ru": "Советская власть опирается на трудовые коллективы.",
+    "en": "Soviet power is based on labor collectives.",
+    "es": "El poder soviético se basa en los colectivos de trabajo.",
+    "fr": "Le pouvoir soviétique repose sur les collectifs de travail."
+  },
+  {
+    "id": "p_23",
+    "type": "paragraph",
+    "ru": "Трудовой коллектив или совет направляет делегата в орган власти, даёт ему наказы и сохраняет право требовать отчёта. Делегат сохраняет самостоятельность решений.",
+    "en": "A labor collective or soviet sends a delegate to a governing body, gives the delegate mandates, and retains the right to demand an account. The delegate retains independence in making decisions.",
+    "es": "Un colectivo de trabajo o soviet envía a un delegado a un órgano de poder, le da mandatos y conserva el derecho a exigirle cuentas. El delegado mantiene autonomía en sus decisiones.",
+    "fr": "Un collectif de travail ou un soviet envoie un délégué dans un organe de pouvoir, lui donne des mandats et conserve le droit de lui demander des comptes. Le délégué garde son autonomie de décision."
+  },
+  {
+    "id": "p_24",
+    "type": "paragraph",
+    "ru": "Трудовой коллектив имеет объективный критерий оценки управления — результаты совместного труда.",
+    "en": "A labor collective has an objective criterion for evaluating management: the results of its joint labor.",
+    "es": "El colectivo de trabajo dispone de un criterio objetivo para evaluar la dirección: los resultados del trabajo conjunto.",
+    "fr": "Le collectif de travail dispose d'un critère objectif pour évaluer la direction : les résultats du travail commun."
+  },
+  {
+    "id": "p_25",
+    "type": "paragraph",
+    "ru": "Манипулирование трудовым коллективом вступает в противоречие с потребностями труда и создаёт условия либо для устранения манипулятора, либо для распада коллектива.",
+    "en": "Manipulating a labor collective conflicts with the needs of labor and creates conditions either for removing the manipulator or for the collective to break apart.",
+    "es": "La manipulación de un colectivo de trabajo entra en conflicto con las necesidades del trabajo y crea condiciones para apartar al manipulador o para que el colectivo se desintegre.",
+    "fr": "La manipulation d'un collectif de travail entre en contradiction avec les besoins du travail et crée les conditions soit de l'éviction du manipulateur, soit de la dissolution du collectif."
+  },
+  {
+    "id": "p_26",
+    "type": "paragraph",
+    "ru": "Качественное отличие советской формы власти в рамках исследуемой концепции заключается в том, что она опирается на культурный уровень организации материи — труд.",
+    "en": "Within the concept examined, the qualitative distinction of the Soviet form of power is that it rests on labor, a cultural level of the organization of matter.",
+    "es": "Dentro de la concepción estudiada, la diferencia cualitativa de la forma soviética de poder consiste en que se apoya en el trabajo, un nivel cultural de organización de la materia.",
+    "fr": "Dans le cadre de la conception étudiée, la différence qualitative de la forme soviétique de pouvoir tient au fait qu'elle repose sur le travail, un niveau culturel d'organisation de la matière."
+  },
+  {
+    "id": "sec_8",
+    "type": "section",
+    "ru": "Смена терминологии",
+    "en": "A Change in Terminology",
+    "es": "Cambio de terminología",
+    "fr": "Évolution de la terminologie"
+  },
+  {
+    "id": "p_27",
+    "type": "paragraph",
+    "ru": "Термин «демократия» приобрёл множество исторических, политических и идеологических трактовок, препятствующих онтологическому исследованию культурной основы власти и вступающих с ним в противоречие.",
+    "en": "The term “democracy” has acquired many historical, political, and ideological interpretations that hinder, and conflict with, an ontological study of the cultural basis of power.",
+    "es": "El término «democracia» ha adquirido numerosas interpretaciones históricas, políticas e ideológicas que obstaculizan y contradicen el estudio ontológico de la base cultural del poder.",
+    "fr": "Le terme « démocratie » a acquis de nombreuses interprétations historiques, politiques et idéologiques qui entravent et contredisent l'étude ontologique du fondement culturel du pouvoir."
+  },
+  {
+    "id": "p_28",
+    "type": "paragraph",
+    "ru": "В ходе исследования произошёл переход от термина «демократическая власть» к термину «договорная власть».",
+    "en": "In the course of the study, the term “democratic power” was replaced by “contractual power.”",
+    "es": "Durante el estudio, se pasó del término «poder democrático» al de «poder contractual».",
+    "fr": "Au cours de l'étude, le terme « pouvoir démocratique » a été remplacé par celui de « pouvoir contractuel »."
+  },
+  {
+    "id": "p_29",
+    "type": "paragraph",
+    "ru": "Согласно выработанной в исследовании классификации, распространённые индивидуальные и партийные формы демократии опираются на толпу, обнаруживая тем самым социальную основу в построении.",
+    "en": "According to the classification developed in the study, the widespread individual and party-based forms of democracy rely on a crowd and therefore have a social basis in their structure.",
+    "es": "Según la clasificación elaborada en el estudio, las formas extendidas de democracia individual y partidista se apoyan en una multitud y, por tanto, tienen una base social en su estructura.",
+    "fr": "Selon la classification élaborée dans l'étude, les formes courantes de démocratie individuelle et partisane s'appuient sur une foule et possèdent donc un fondement social dans leur structure."
+  },
+  {
+    "id": "p_30",
+    "type": "paragraph",
+    "ru": "Термин «договорная власть» отражает качественное отличие метода осуществления власти и охватывает обе выявленные формы договорной власти независимо от их политических наименований.",
+    "en": "The term “contractual power” captures the qualitative distinction in the method of exercising power and covers both identified forms, regardless of their political names.",
+    "es": "El término «poder contractual» expresa la diferencia cualitativa del método de ejercicio del poder y abarca las dos formas identificadas, independientemente de sus denominaciones políticas.",
+    "fr": "Le terme « pouvoir contractuel » exprime la différence qualitative de la méthode d'exercice du pouvoir et englobe les deux formes identifiées, quels que soient leurs noms politiques."
+  },
+  {
+    "id": "sec_9",
+    "type": "section",
+    "ru": "Анархия, охлократия и прочие «-кратии»",
+    "en": "Anarchy, Ochlocracy, and Other “-cracies”",
+    "es": "Anarquía, oclocracia y otras «-cracias»",
+    "fr": "Anarchie, ochlocratie et autres « -craties »"
+  },
+  {
+    "id": "p_31",
+    "type": "paragraph",
+    "ru": "Анархия в начальном пределе представляет биологический уровень развития индивидуумов. В развитом пределе — договорную власть предельно-минимального организационно-демократического уровня.",
+    "en": "At its initial limit, anarchy represents the biological level of individual development. At its developed limit, it represents contractual power at the lowest possible organizational and democratic level.",
+    "es": "En su límite inicial, la anarquía representa el nivel biológico de desarrollo de los individuos. En su límite desarrollado, representa el poder contractual en el nivel organizativo y democrático mínimo posible.",
+    "fr": "À sa limite initiale, l'anarchie représente le niveau biologique du développement des individus. À sa limite développée, elle représente un pouvoir contractuel au niveau organisationnel et démocratique minimal."
+  },
+  {
+    "id": "p_32",
+    "type": "paragraph",
+    "ru": "Охлократия является социальным уровнем организации — толпой. Власти нет, есть социальная реакция на раздражители.",
+    "en": "Ochlocracy is a social level of organization: the crowd. There is no power, only a social reaction to stimuli.",
+    "es": "La oclocracia es un nivel social de organización: la multitud. No hay poder, sino una reacción social ante estímulos.",
+    "fr": "L'ochlocratie est un niveau social d'organisation : la foule. Il n'y a pas de pouvoir, mais une réaction sociale aux stimuli."
+  },
+  {
+    "id": "p_33",
+    "type": "paragraph",
+    "ru": "Прочие определяемые формы власти, не являющиеся договорными, — это культурно развитые социальные формы в различных сочетаниях.",
+    "en": "Other identified forms of power that are not contractual are culturally developed social forms in various combinations.",
+    "es": "Las demás formas de poder identificadas que no son contractuales son formas sociales culturalmente desarrolladas en diversas combinaciones.",
+    "fr": "Les autres formes de pouvoir identifiées qui ne sont pas contractuelles sont des formes sociales culturellement développées, combinées de diverses manières."
+  },
+  {
+    "id": "sec_10",
+    "type": "section",
+    "ru": "Выводы",
+    "en": "Conclusions",
+    "es": "Conclusiones",
+    "fr": "Conclusions"
+  },
+  {
+    "id": "p_34",
+    "type": "paragraph",
+    "ru": "Онтологические корни договорной власти лежат в развитии труда. Договорная власть возникает вследствие распространения понятийного планирования на организацию властных отношений.",
+    "en": "The ontological roots of contractual power lie in the development of labor. Contractual power emerges when conceptual planning extends to the organization of power relations.",
+    "es": "Las raíces ontológicas del poder contractual se encuentran en el desarrollo del trabajo. El poder contractual surge cuando la planificación conceptual se extiende a la organización de las relaciones de poder.",
+    "fr": "Les racines ontologiques du pouvoir contractuel résident dans le développement du travail. Le pouvoir contractuel apparaît lorsque la planification conceptuelle s'étend à l'organisation des relations de pouvoir."
+  },
+  {
+    "id": "p_35",
+    "type": "paragraph",
+    "ru": "Развитие договорной власти обнаруживает два качественно различных уровня организации управляемых — социальный (толпа) и культурный (трудовой коллектив).",
+    "en": "The development of contractual power reveals two qualitatively different levels of organizing those governed: the social level (the crowd) and the cultural level (the labor collective).",
+    "es": "El desarrollo del poder contractual revela dos niveles cualitativamente distintos de organización de los gobernados: el social (la multitud) y el cultural (el colectivo de trabajo).",
+    "fr": "Le développement du pouvoir contractuel fait apparaître deux niveaux qualitativement distincts d'organisation des gouvernés : le niveau social (la foule) et le niveau culturel (le collectif de travail)."
+  },
+  {
+    "id": "p_36",
+    "type": "paragraph",
+    "ru": "Принятая концепция развития форм материи позволила не только раскрыть генезис договорной власти, но и вывести классификацию её форм.",
+    "en": "The adopted concept of the development of forms of matter made it possible both to explain the genesis of contractual power and to derive a classification of its forms.",
+    "es": "La concepción adoptada sobre el desarrollo de las formas de la materia permitió explicar la génesis del poder contractual y derivar una clasificación de sus formas.",
+    "fr": "La conception retenue du développement des formes de la matière a permis d'expliquer la genèse du pouvoir contractuel et d'en déduire une classification des formes."
+  },
+  {
+    "id": "p_37",
+    "type": "paragraph",
+    "ru": "Исследование эффективности различных форм власти, условий их применения, особенностей функционирования, отчуждения и перерождения выходит за рамки поставленной онтологической задачи.",
+    "en": "An investigation of the effectiveness of different forms of power, the conditions for their use, and their operation, alienation, and degeneration lies beyond the scope of this ontological inquiry.",
+    "es": "El análisis de la eficacia de las distintas formas de poder, las condiciones de su aplicación y sus particularidades de funcionamiento, enajenación y degeneración excede el alcance de esta investigación ontológica.",
+    "fr": "L'étude de l'efficacité des différentes formes de pouvoir, de leurs conditions d'application et de leur fonctionnement, aliénation et dénaturation dépasse le cadre de cette recherche ontologique."
+  }
+]

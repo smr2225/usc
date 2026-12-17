@@ -26,7 +26,8 @@ function renderThry(lang) {
   const linksBox = document.getElementById('tr-links');
   if (linksBox) {
     const links = [
-      { url: 'sc_kn/sc_kn.html', id: 'link_sc_kn' }
+      { url: 'sc_kn/sc_kn.html', id: 'link_sc_kn' },
+      { url: 'ovdv/ovdv.html', id: 'link_ovdv' }
     ];
     linksBox.innerHTML = links.map(l => 
       `<li><a href="${l.url}" class="thry-link">${getText(l.id, lang)}</a></li>`
